@@ -8,8 +8,6 @@ I build custom AI agents that take repetitive work off the team. I also use Clau
 
 I own multisite, multi-brand and multilingual content architecture in Sanity and Storyblok, and plan migrations from legacy CMS platforms to headless platforms.
 
-My niche is migrating websites to Astro and Sanity CMS, with a focus on Core Web Vitals and the content editing experience, and engineering custom AI agents around the work your team currently does by hand. I offer this through augustynglowacki.com.
-
 Bachelor of Engineering in Computer Science.
 
 <img src="https://user-images.githubusercontent.com/71926817/179848450-0ff57b35-6c23-4754-aa86-5052ab615356.gif" alt="">
